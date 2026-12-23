@@ -13,7 +13,7 @@
 | :--- | :--- | :--- | :--- |
 
 - **Web Workbench**: [https://zoth-egregore.netlify.app](https://zoth-egregore.netlify.app)
-- **Zoth Studio Ecosystem**: [https://zoth.nullai.tech](https://zoth.nullai.tech)
+- **Zoth Studio Ecosystem**: [https://zoth.tech](https://zoth.tech)
 - **Standalone Loopback Endpoint**: `http://127.0.0.1:8147/v1`
 - **Support Development**: [https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 
@@ -28,7 +28,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/zoth-egregore.git
+git clone https://github.com/NullAITech/zoth-egregore.git
 cd zoth-egregore
 pip install -e .                    # zero third-party runtime dependencies
 
